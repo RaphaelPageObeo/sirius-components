@@ -77,6 +77,8 @@
 - https://github.com/eclipse-sirius/sirius-web/issues/7253[#7253] [releng] Use default Docker image tagging rules to avoid publishing per-commit tags.
 - [doc] Document the Explorer `Collapse all` action.
 - [doc] Document how to duplicate semantic elements and representations from the Explorer.
+- https://github.com/eclipse-sirius/sirius-web/issues/6887[#6887] Fix the stale deprecation Javadocs of `VariableManager.SELF` and `IEditingContext.EDITING_CONTEXT`.
+
 
 
 == 2026.12.0
@@ -149,7 +151,6 @@ Note that older manifests can still be imported in the current version of Sirius
 - [releng] Switch to https://github.com/eclipse-sirius/sirius-emf-json[EMFJson 2.5.6].
 
 
-
 === Bug fixes
 
 - https://github.com/eclipse-sirius/sirius-web/issues/6035[#6035] [tree] Fix an issue where explorer subscription was initiated before retrieving explorer filters
@@ -203,6 +204,7 @@ At least 10 to 25 lines of documentation must be added in every pull request dep
 - https://github.com/eclipse-sirius/sirius-web/issues/7198[#7198] [diagram] Render inside labels and node actions separately
 - https://github.com/eclipse-sirius/sirius-web/issues/6453[#6453] [sirius-web] Exported project manifests now contain namespace:name@version dependencies instead of non-portable UUID.
 This makes dependencies portable across Sirius Web instances, as long as the same library (with the same namespace, name, version) is available.
+
 
 
 == 2026.11.0
